@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">The yield gap by apartment size</title><desc id="desc">Each size had a lower estimated yield in September to November 2026 than in the winter reference period.</desc>
+<rect width="1280" height="800" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="60.00" y="58.00" text-anchor="start" font-size="22" font-weight="700" fill="#007567">TAZA   /   NET YIELD INDEX</text>
+<text x="1220.00" y="58.00" text-anchor="end" font-size="22" font-weight="700" fill="#456078">Study comparison · 2026</text>
+<text x="60.00" y="129.00" text-anchor="start" font-size="48" font-weight="700" fill="#10284c">The yield gap by apartment size</text>
+<text x="60.00" y="179.00" text-anchor="start" font-size="27" font-weight="400" fill="#456078">Annual yield after the service charge · Taza study estimates</text>
+<circle cx="75.00" cy="240.00" r="10" fill="#b74319"/>
+<text x="99.00" y="249.00" text-anchor="start" font-size="25" font-weight="700" fill="#10284c">Sep–Nov 2026</text>
+<circle cx="375.00" cy="240.00" r="10" fill="#007567"/>
+<text x="399.00" y="249.00" text-anchor="start" font-size="25" font-weight="700" fill="#10284c">Dec 2025–Feb 2026</text>
+<text x="1215.00" y="249.00" text-anchor="end" font-size="23" font-weight="700" fill="#456078">Change in bp</text>
+<path d="M310.00 279.00 L310.00 590.00" stroke="#d2dfe6" stroke-width="2" stroke-dasharray="none"/>
+<text x="310.00" y="634.00" text-anchor="middle" font-size="23" font-weight="400" fill="#456078">4%</text>
+<path d="M490.00 279.00 L490.00 590.00" stroke="#d2dfe6" stroke-width="2" stroke-dasharray="none"/>
+<text x="490.00" y="634.00" text-anchor="middle" font-size="23" font-weight="400" fill="#456078">5%</text>
+<path d="M670.00 279.00 L670.00 590.00" stroke="#d2dfe6" stroke-width="2" stroke-dasharray="none"/>
+<text x="670.00" y="634.00" text-anchor="middle" font-size="23" font-weight="400" fill="#456078">6%</text>
+<path d="M850.00 279.00 L850.00 590.00" stroke="#d2dfe6" stroke-width="2" stroke-dasharray="none"/>
+<text x="850.00" y="634.00" text-anchor="middle" font-size="23" font-weight="400" fill="#456078">7%</text>
+<path d="M1030.00 279.00 L1030.00 590.00" stroke="#d2dfe6" stroke-width="2" stroke-dasharray="none"/>
+<text x="1030.00" y="634.00" text-anchor="middle" font-size="23" font-weight="400" fill="#456078">8%</text>
+<text x="60.00" y="323.00" text-anchor="start" font-size="27" font-weight="700" fill="#10284c">Studio</text>
+<path d="M911.20 314.00 L763.60 314.00" stroke="#92b9b5" stroke-width="6" stroke-dasharray="none"/>
+<circle cx="911.20" cy="314.00" r="11" fill="#007567"/>
+<circle cx="763.60" cy="314.00" r="11" fill="#b74319"/>
+<text x="743.60" y="323.00" text-anchor="end" font-size="25" font-weight="700" fill="#b74319">6.52%</text>
+<text x="931.20" y="323.00" text-anchor="start" font-size="25" font-weight="700" fill="#007567">7.34%</text>
+<text x="1215.00" y="323.00" text-anchor="end" font-size="28" font-weight="700" fill="#10284c">-82</text>
+<text x="60.00" y="405.00" text-anchor="start" font-size="27" font-weight="700" fill="#10284c">1 bedroom</text>
+<path d="M729.40 396.00 L601.60 396.00" stroke="#92b9b5" stroke-width="6" stroke-dasharray="none"/>
+<circle cx="729.40" cy="396.00" r="11" fill="#007567"/>
+<circle cx="601.60" cy="396.00" r="11" fill="#b74319"/>
+<text x="581.60" y="405.00" text-anchor="end" font-size="25" font-weight="700" fill="#b74319">5.62%</text>
+<text x="749.40" y="405.00" text-anchor="start" font-size="25" font-weight="700" fill="#007567">6.33%</text>
+<text x="1215.00" y="405.00" text-anchor="end" font-size="28" font-weight="700" fill="#10284c">-71</text>
+<text x="60.00" y="487.00" text-anchor="start" font-size="27" font-weight="700" fill="#10284c">2 bedroom</text>
+<path d="M612.40 478.00 L488.20 478.00" stroke="#92b9b5" stroke-width="6" stroke-dasharray="none"/>
+<circle cx="612.40" cy="478.00" r="11" fill="#007567"/>
+<circle cx="488.20" cy="478.00" r="11" fill="#b74319"/>
+<text x="468.20" y="487.00" text-anchor="end" font-size="25" font-weight="700" fill="#b74319">4.99%</text>
+<text x="632.40" y="487.00" text-anchor="start" font-size="25" font-weight="700" fill="#007567">5.68%</text>
+<text x="1215.00" y="487.00" text-anchor="end" font-size="28" font-weight="700" fill="#10284c">-69</text>
+<text x="60.00" y="569.00" text-anchor="start" font-size="27" font-weight="700" fill="#10284c">3 bedroom</text>
+<path d="M531.40 560.00 L416.20 560.00" stroke="#92b9b5" stroke-width="6" stroke-dasharray="none"/>
+<circle cx="531.40" cy="560.00" r="11" fill="#007567"/>
+<circle cx="416.20" cy="560.00" r="11" fill="#b74319"/>
+<text x="396.20" y="569.00" text-anchor="end" font-size="25" font-weight="700" fill="#b74319">4.59%</text>
+<text x="551.40" y="569.00" text-anchor="start" font-size="25" font-weight="700" fill="#007567">5.23%</text>
+<text x="1215.00" y="569.00" text-anchor="end" font-size="28" font-weight="700" fill="#10284c">-64</text>
+<text x="60.00" y="693.00" text-anchor="start" font-size="23" font-weight="400" fill="#456078">Separate period estimates by size. One basis point (bp) equals 0.01 percentage point.</text>
+<path d="M60.00 720.00 L1220.00 720.00" stroke="#d2dfe6" stroke-width="2" stroke-dasharray="none"/>
+<text x="60.00" y="766.00" text-anchor="start" font-size="24" font-weight="700" fill="#10284c">Taza · taza.ae</text>
+<text x="1220.00" y="766.00" text-anchor="end" font-size="22" font-weight="400" fill="#456078">Source · Taza calculations from Dubai Land Department open data</text>
+</g></svg>

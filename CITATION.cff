@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and acknowledge the providers listed in NOTICE.md."
+type: software
+title: "Taza Net Yield Index"
+abstract: "The Taza Net Yield Index stood at 88.42 in Nov 2026 (Dec 2025–Feb 2026 = 100 at a 6.49% after-charge yield). The model puts Dubai apartment yields at 6.95% gross and 5.74% after the service charge alone. Modelled city benchmark with a fixed annual charge. Vacancy, repairs, management, finance and purchase costs are excluded. Late registrations can affect the latest month. Code is MIT. Data reuse terms are described in NOTICE.md."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-net-yield-index"
+url: "https://github.com/taza-ae/dubai-net-yield-index"
+license: MIT
+keywords: ["Dubai", "data journalism", "Taza Research", "rental yields", "service charges", "Ejari", "apartment prices"]

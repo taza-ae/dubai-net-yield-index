@@ -1,0 +1,32 @@
+{
+  "title": "Taza Net Yield Index · 2026-11",
+  "description": "<p>Dubai apartment yield after a fixed service charge · 88.42 index points · 2026-11</p><p>Dec 2025–Feb 2026 = 100 at a 6.49% after-charge yield</p><p><strong>The Taza Net Yield Index stood at 88.42 in Nov 2026 (Dec 2025–Feb 2026 = 100 at a 6.49% after-charge yield). The model puts Dubai apartment yields at 6.95% gross and 5.74% after the service charge alone.</strong></p><p>The modelled after-charge yield changed by +5.3 basis points over the month and -66.1 basis points over the year.</p><p>Dec 2024 – Nov 2026. Apply the monthly new lease index to a reference gross yield of 7.66%, deduct the fixed fee of 1.17% of reference price, then divide by the resale price factor and rebase to 6.49% = 100.</p><p>Modelled city benchmark with a fixed annual charge. Vacancy, repairs, management, finance and purchase costs are excluded. Late registrations can affect the latest month.</p><p>24 rows, 1 supporting table, CSV, JSON, Parquet, editable vector charts and a Python notebook. Run build.py --check to test the calculations.</p><p><a href=\"https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-net-yield-index\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-net-yield-index\">Research and sources</a></p><p>بلغ مؤشر تازا لعائد شقق دبي في 2026-11 نحو 88.42 نقطة، وبلغ العائد السنوي المقدّر 5.74٪ بعد خصم رسوم الخدمات الثابتة وحدها.</p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source data from Taza city aggregates from Dubai Land Department open data. MIT for code, CC BY 4.0 for derived tables. See <a href=\"https://github.com/taza-ae/dubai-net-yield-index/blob/main/NOTICE.md\">reuse terms</a>.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "data journalism",
+    "Taza Research",
+    "rental yields",
+    "service charges",
+    "Ejari",
+    "apartment prices"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-net-yield-index",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

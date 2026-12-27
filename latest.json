@@ -1,0 +1,121 @@
+{
+  "latest_period": "2026-11",
+  "latest_value": 88.42,
+  "unit": "index points",
+  "signal": "Dubai apartment yield after a fixed service charge",
+  "base": "Dec 2025–Feb 2026 = 100 at a 6.49% after-charge yield",
+  "frequency": "monthly",
+  "trend": [
+    [
+      "2024-12",
+      99.45
+    ],
+    [
+      "2025-01",
+      98.96
+    ],
+    [
+      "2025-02",
+      99.11
+    ],
+    [
+      "2025-03",
+      97.6
+    ],
+    [
+      "2025-04",
+      97.0
+    ],
+    [
+      "2025-05",
+      96.09
+    ],
+    [
+      "2025-06",
+      95.26
+    ],
+    [
+      "2025-07",
+      94.54
+    ],
+    [
+      "2025-08",
+      95.2
+    ],
+    [
+      "2025-09",
+      96.2
+    ],
+    [
+      "2025-10",
+      97.69
+    ],
+    [
+      "2025-11",
+      98.6
+    ],
+    [
+      "2025-12",
+      99.75
+    ],
+    [
+      "2026-01",
+      100.98
+    ],
+    [
+      "2026-02",
+      99.39
+    ],
+    [
+      "2026-03",
+      97.71
+    ],
+    [
+      "2026-04",
+      91.35
+    ],
+    [
+      "2026-05",
+      90.38
+    ],
+    [
+      "2026-06",
+      87.86
+    ],
+    [
+      "2026-07",
+      87.01
+    ],
+    [
+      "2026-08",
+      86.4
+    ],
+    [
+      "2026-09",
+      86.68
+    ],
+    [
+      "2026-10",
+      87.6
+    ],
+    [
+      "2026-11",
+      88.42
+    ]
+  ],
+  "id": "dubai-net-yield-index",
+  "title": "Taza Net Yield Index",
+  "edition": "1.0.0",
+  "summary": "The Taza Net Yield Index stood at 88.42 in Nov 2026 (Dec 2025–Feb 2026 = 100 at a 6.49% after-charge yield). The model puts Dubai apartment yields at 6.95% gross and 5.74% after the service charge alone.",
+  "limitations": "Modelled city benchmark with a fixed annual charge. Vacancy, repairs, management, finance and purchase costs are excluded. Late registrations can affect the latest month.",
+  "source_url": "https://github.com/taza-ae/dubai-net-yield-index",
+  "credit": "Taza (https://taza.ae/), “Taza Net Yield Index” v1.0.0. Data from Taza city aggregates from Dubai Land Department open data. https://github.com/taza-ae/dubai-net-yield-index/releases/tag/v1.0.0",
+  "license": "CC BY 4.0",
+  "terms": "https://github.com/taza-ae/dubai-net-yield-index/blob/main/NOTICE.md",
+  "csv": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/data.csv",
+  "json": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/records.json",
+  "provider": "Taza city aggregates from Dubai Land Department open data",
+  "method": "Apply the monthly new lease index to a reference gross yield of 7.66%, deduct the fixed fee of 1.17% of reference price, then divide by the resale price factor and rebase to 6.49% = 100.",
+  "summary_ar": "بلغ مؤشر تازا لعائد شقق دبي في 2026-11 نحو 88.42 نقطة، وبلغ العائد السنوي المقدّر 5.74٪ بعد خصم رسوم الخدمات الثابتة وحدها.",
+  "doi": null
+}

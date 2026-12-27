@@ -1,0 +1,39 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 24,
+    "fields": [
+      "month",
+      "net_yield_index",
+      "net_yield_pct",
+      "gross_yield_pct",
+      "charge_drag_bp",
+      "charge_share_pct",
+      "vs_base_bp",
+      "rent_effect_bp",
+      "price_effect_bp",
+      "mom_bp",
+      "yoy_bp",
+      "rent_to_base_pct",
+      "price_to_base_pct",
+      "resale_price_index",
+      "new_contract_rent_index",
+      "renewal_rent_index",
+      "resale_sales",
+      "new_contracts",
+      "renewals"
+    ]
+  },
+  {
+    "name": "scenarios",
+    "path": "scenarios.csv",
+    "rows": 216,
+    "fields": [
+      "month",
+      "rent_change_pct",
+      "charge_change_pct",
+      "net_yield_pct"
+    ]
+  }
+]

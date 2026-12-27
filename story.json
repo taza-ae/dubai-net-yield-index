@@ -1,0 +1,156 @@
+{
+  "id": "dubai-net-yield-index",
+  "title": "Taza Net Yield Index",
+  "edition": "1.0.0",
+  "coverage": "Dec 2024 – Nov 2026",
+  "author": "Taza",
+  "author_url": "https://taza.ae/",
+  "source_url": "https://github.com/taza-ae/dubai-net-yield-index",
+  "credit": "Taza (https://taza.ae/), “Taza Net Yield Index” v1.0.0. Data from Taza city aggregates from Dubai Land Department open data. https://github.com/taza-ae/dubai-net-yield-index/releases/tag/v1.0.0",
+  "provider": "Taza city aggregates from Dubai Land Department open data",
+  "license": "CC BY 4.0",
+  "terms": "https://github.com/taza-ae/dubai-net-yield-index/blob/main/NOTICE.md",
+  "summary": "The Taza Net Yield Index stood at 88.42 in Nov 2026 (Dec 2025–Feb 2026 = 100 at a 6.49% after-charge yield). The model puts Dubai apartment yields at 6.95% gross and 5.74% after the service charge alone.",
+  "context": "The modelled after-charge yield changed by +5.3 basis points over the month and -66.1 basis points over the year.",
+  "limitations": "Modelled city benchmark with a fixed annual charge. Vacancy, repairs, management, finance and purchase costs are excluded. Late registrations can affect the latest month.",
+  "method": "Apply the monthly new lease index to a reference gross yield of 7.66%, deduct the fixed fee of 1.17% of reference price, then divide by the resale price factor and rebase to 6.49% = 100.",
+  "summary_ar": "بلغ مؤشر تازا لعائد شقق دبي في 2026-11 نحو 88.42 نقطة، وبلغ العائد السنوي المقدّر 5.74٪ بعد خصم رسوم الخدمات الثابتة وحدها.",
+  "rows": 24,
+  "csv": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/data.csv",
+  "json": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/records.json",
+  "schema": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/datapackage.json",
+  "chart": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/chart.png",
+  "svg": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/chart.svg",
+  "embed": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/embed.html",
+  "html": "<iframe title=\"Taza Net Yield Index\" src=\"https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
+  "inputs": "https://github.com/taza-ae/dubai-net-yield-index/blob/main/METHOD.md",
+  "headline": "The Taza Net Yield Index stood at 88.42 in Nov 2026 (Dec 2025–Feb 2026 = 100 at a 6.49% after-charge yield). The model puts Dubai apartment yields at 6.95% gross and 5.74% after the service charge alone.",
+  "doi": null,
+  "interactive": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/explore.html",
+  "notebook": "https://github.com/taza-ae/dubai-net-yield-index/blob/main/study.ipynb",
+  "supplementary_tables": [
+    {
+      "name": "scenarios",
+      "path": "scenarios.csv",
+      "rows": 216,
+      "fields": [
+        "month",
+        "rent_change_pct",
+        "charge_change_pct",
+        "net_yield_pct"
+      ],
+      "url": "https://raw.githubusercontent.com/taza-ae/dubai-net-yield-index/v1.0.0/scenarios.csv",
+      "sha256": "5c52970ac6fbaa0da77ab3fc10731cbec790ea43138c15c84340b301d1c260f1"
+    }
+  ],
+  "huggingface": "https://huggingface.co/datasets/taza-ae/dubai-net-yield-index",
+  "latest_period": "2026-11",
+  "latest_value": 88.42,
+  "unit": "index points",
+  "signal": "Dubai apartment yield after a fixed service charge",
+  "base": "Dec 2025–Feb 2026 = 100 at a 6.49% after-charge yield",
+  "frequency": "monthly",
+  "trend": [
+    [
+      "2024-12",
+      99.45
+    ],
+    [
+      "2025-01",
+      98.96
+    ],
+    [
+      "2025-02",
+      99.11
+    ],
+    [
+      "2025-03",
+      97.6
+    ],
+    [
+      "2025-04",
+      97.0
+    ],
+    [
+      "2025-05",
+      96.09
+    ],
+    [
+      "2025-06",
+      95.26
+    ],
+    [
+      "2025-07",
+      94.54
+    ],
+    [
+      "2025-08",
+      95.2
+    ],
+    [
+      "2025-09",
+      96.2
+    ],
+    [
+      "2025-10",
+      97.69
+    ],
+    [
+      "2025-11",
+      98.6
+    ],
+    [
+      "2025-12",
+      99.75
+    ],
+    [
+      "2026-01",
+      100.98
+    ],
+    [
+      "2026-02",
+      99.39
+    ],
+    [
+      "2026-03",
+      97.71
+    ],
+    [
+      "2026-04",
+      91.35
+    ],
+    [
+      "2026-05",
+      90.38
+    ],
+    [
+      "2026-06",
+      87.86
+    ],
+    [
+      "2026-07",
+      87.01
+    ],
+    [
+      "2026-08",
+      86.4
+    ],
+    [
+      "2026-09",
+      86.68
+    ],
+    [
+      "2026-10",
+      87.6
+    ],
+    [
+      "2026-11",
+      88.42
+    ]
+  ],
+  "kit": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/dubai-net-yield-index.zip",
+  "parquet": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/data.parquet",
+  "cover": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/cover.jpg",
+  "date": "2026-12-27",
+  "latest_url": "https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/latest.json"
+}

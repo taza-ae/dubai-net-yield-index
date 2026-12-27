@@ -1,0 +1,132 @@
+{
+  "name": "dubai-net-yield-index",
+  "title": "Taza Net Yield Index",
+  "description": "The Taza Net Yield Index stood at 88.42 in Nov 2026 (Dec 2025–Feb 2026 = 100 at a 6.49% after-charge yield). The model puts Dubai apartment yields at 6.95% gross and 5.74% after the service charge alone. Modelled city benchmark with a fixed annual charge. Vacancy, repairs, management, finance and purchase costs are excluded. Late registrations can affect the latest month.",
+  "homepage": "https://github.com/taza-ae/dubai-net-yield-index",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0",
+      "path": "https://github.com/taza-ae/dubai-net-yield-index/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string",
+            "description": "Calendar month, YYYY-MM"
+          },
+          {
+            "name": "net_yield_index",
+            "type": "number",
+            "description": "Modelled yield after the fixed service charge, reference = 100"
+          },
+          {
+            "name": "net_yield_pct",
+            "type": "number",
+            "description": "Modelled annual yield after service charge only, %"
+          },
+          {
+            "name": "gross_yield_pct",
+            "type": "number",
+            "description": "Modelled annual gross yield, %"
+          },
+          {
+            "name": "charge_drag_bp",
+            "type": "number",
+            "description": "Gross less after-charge yield, basis points"
+          },
+          {
+            "name": "charge_share_pct",
+            "type": "number",
+            "description": "Fixed charge as a share of modelled annual rent, %"
+          },
+          {
+            "name": "vs_base_bp",
+            "type": "number",
+            "description": "Change from 6.49%, basis points"
+          },
+          {
+            "name": "rent_effect_bp",
+            "type": "number",
+            "description": "Move rent first at the base price, basis points from base"
+          },
+          {
+            "name": "price_effect_bp",
+            "type": "number",
+            "description": "Then move price at this month’s rent, basis points"
+          },
+          {
+            "name": "mom_bp",
+            "type": "number",
+            "description": "Monthly change in modelled yield, basis points"
+          },
+          {
+            "name": "yoy_bp",
+            "type": "number",
+            "description": "Change over 12 months in modelled yield, basis points"
+          },
+          {
+            "name": "rent_to_base_pct",
+            "type": "number",
+            "description": "Rent change needed for a 6.49% yield at current price and fixed charge, %"
+          },
+          {
+            "name": "price_to_base_pct",
+            "type": "number",
+            "description": "Price change needed for a 6.49% yield at current rent and fixed charge, %"
+          },
+          {
+            "name": "resale_price_index",
+            "type": "number",
+            "description": "Taza resale price per sq ft, winter reference = 100"
+          },
+          {
+            "name": "new_contract_rent_index",
+            "type": "number",
+            "description": "Taza new lease rent, winter reference = 100"
+          },
+          {
+            "name": "renewal_rent_index",
+            "type": "number",
+            "description": "Taza renewal rent, winter reference = 100, context only"
+          },
+          {
+            "name": "resale_sales",
+            "type": "integer",
+            "description": "Sales entering the resale index"
+          },
+          {
+            "name": "new_contracts",
+            "type": "integer",
+            "description": "Contracts entering the new lease index"
+          },
+          {
+            "name": "renewals",
+            "type": "integer",
+            "description": "Contracts entering the renewal index"
+          }
+        ]
+      }
+    },
+    {
+      "name": "scenarios",
+      "path": "scenarios.csv",
+      "format": "csv"
+    }
+  ]
+}

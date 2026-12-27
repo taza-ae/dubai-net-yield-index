@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">Dubai apartment yields after the service charge</title><desc id="desc">The index runs from 99.45 in Dec 2024 to 88.42 in Nov 2026.</desc>
+<rect width="1280" height="800" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="60.00" y="58.00" text-anchor="start" font-size="22" font-weight="700" fill="#007567">TAZA   /   NET YIELD INDEX</text>
+<text x="1220.00" y="58.00" text-anchor="end" font-size="22" font-weight="700" fill="#456078">Dec 2024 – Nov 2026</text>
+<text x="60.00" y="129.00" text-anchor="start" font-size="48" font-weight="700" fill="#10284c">Dubai apartment yields after the service charge</text>
+<text x="60.00" y="179.00" text-anchor="start" font-size="27" font-weight="400" fill="#456078">Monthly model · 100 = a 6.49% annual yield at Dec 2025 to Feb 2026 levels</text>
+<text x="107.00" y="591.00" text-anchor="end" font-size="23" font-weight="400" fill="#456078">85</text>
+<path d="M135.00 583.00 L1017.00 583.00" stroke="#d2dfe6" stroke-width="2" stroke-dasharray="none"/>
+<text x="107.00" y="508.50" text-anchor="end" font-size="23" font-weight="400" fill="#456078">90</text>
+<path d="M135.00 500.50 L1017.00 500.50" stroke="#d2dfe6" stroke-width="2" stroke-dasharray="none"/>
+<text x="107.00" y="426.00" text-anchor="end" font-size="23" font-weight="400" fill="#456078">95</text>
+<path d="M135.00 418.00 L1017.00 418.00" stroke="#d2dfe6" stroke-width="2" stroke-dasharray="none"/>
+<text x="107.00" y="343.50" text-anchor="end" font-size="23" font-weight="400" fill="#456078">100</text>
+<path d="M135.00 335.50 L1017.00 335.50" stroke="#456078" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="107.00" y="261.00" text-anchor="end" font-size="23" font-weight="400" fill="#456078">105</text>
+<path d="M135.00 253.00 L1017.00 253.00" stroke="#d2dfe6" stroke-width="2" stroke-dasharray="none"/>
+<text x="135.00" y="633.00" text-anchor="middle" font-size="22" font-weight="400" fill="#456078">Dec 2024</text>
+<text x="326.74" y="633.00" text-anchor="middle" font-size="22" font-weight="400" fill="#456078">May 2025</text>
+<text x="518.48" y="633.00" text-anchor="middle" font-size="22" font-weight="400" fill="#456078">Oct 2025</text>
+<text x="710.22" y="633.00" text-anchor="middle" font-size="22" font-weight="400" fill="#456078">Mar 2026</text>
+<text x="863.61" y="633.00" text-anchor="middle" font-size="22" font-weight="400" fill="#456078">Jul 2026</text>
+<text x="1017.00" y="633.00" text-anchor="middle" font-size="22" font-weight="400" fill="#456078">Nov 2026</text>
+<polyline points="135.00,344.57 173.35,352.66 211.70,350.19 250.04,375.10 288.39,385.00 326.74,400.01 365.09,413.71 403.43,425.59 441.78,414.70 480.13,398.20 518.48,373.62 556.83,358.60 595.17,339.62 633.52,319.33 671.87,345.56 710.22,373.29 748.57,478.23 786.91,494.23 825.26,535.81 863.61,549.83 901.96,559.90 940.30,555.28 978.65,540.10 1017.00,526.57" stroke="#007567" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<circle cx="135.00" cy="344.57" r="5" fill="#007567"/>
+<circle cx="173.35" cy="352.66" r="5" fill="#007567"/>
+<circle cx="211.70" cy="350.19" r="5" fill="#007567"/>
+<circle cx="250.04" cy="375.10" r="5" fill="#007567"/>
+<circle cx="288.39" cy="385.00" r="5" fill="#007567"/>
+<circle cx="326.74" cy="400.01" r="5" fill="#007567"/>
+<circle cx="365.09" cy="413.71" r="5" fill="#007567"/>
+<circle cx="403.43" cy="425.59" r="5" fill="#007567"/>
+<circle cx="441.78" cy="414.70" r="5" fill="#007567"/>
+<circle cx="480.13" cy="398.20" r="5" fill="#007567"/>
+<circle cx="518.48" cy="373.62" r="5" fill="#007567"/>
+<circle cx="556.83" cy="358.60" r="5" fill="#007567"/>
+<circle cx="595.17" cy="339.62" r="5" fill="#007567"/>
+<circle cx="633.52" cy="319.33" r="5" fill="#007567"/>
+<circle cx="671.87" cy="345.56" r="5" fill="#007567"/>
+<circle cx="710.22" cy="373.29" r="5" fill="#007567"/>
+<circle cx="748.57" cy="478.23" r="5" fill="#007567"/>
+<circle cx="786.91" cy="494.23" r="5" fill="#007567"/>
+<circle cx="825.26" cy="535.81" r="5" fill="#007567"/>
+<circle cx="863.61" cy="549.83" r="5" fill="#007567"/>
+<circle cx="901.96" cy="559.90" r="5" fill="#007567"/>
+<circle cx="940.30" cy="555.28" r="5" fill="#007567"/>
+<circle cx="978.65" cy="540.10" r="5" fill="#007567"/>
+<circle cx="1017.00" cy="526.57" r="5" fill="#007567"/>
+<circle cx="1017.00" cy="526.57" r="11" fill="#b74319"/>
+<text x="1050.00" y="520.57" text-anchor="start" font-size="36" font-weight="700" fill="#b74319">88.42</text>
+<text x="1050.00" y="558.57" text-anchor="start" font-size="24" font-weight="700" fill="#10284c">5.74% yield</text>
+<text x="60.00" y="693.00" text-anchor="start" font-size="23" font-weight="400" fill="#456078">The model holds the annual charge fixed in dirhams. It excludes all other costs.</text>
+<path d="M60.00 720.00 L1220.00 720.00" stroke="#d2dfe6" stroke-width="2" stroke-dasharray="none"/>
+<text x="60.00" y="766.00" text-anchor="start" font-size="24" font-weight="700" fill="#10284c">Taza · taza.ae</text>
+<text x="1220.00" y="766.00" text-anchor="end" font-size="22" font-weight="400" fill="#456078">Source · Taza calculations from Dubai Land Department open data</text>
+</g></svg>
