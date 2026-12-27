@@ -13,7 +13,7 @@ Modelled city benchmark with a fixed annual charge. Vacancy, repairs, management
 بلغ مؤشر تازا لعائد شقق دبي في 2026-11 نحو 88.42 نقطة، وبلغ العائد السنوي المقدّر 5.74٪ بعد خصم رسوم الخدمات الثابتة وحدها.
 
 ## Citation
-Taza (https://taza.ae/), “Taza Net Yield Index” v1.0.0. Data from Taza city aggregates from Dubai Land Department open data. https://github.com/taza-ae/dubai-net-yield-index/releases/tag/v1.0.0
+Taza (https://taza.ae/), “Taza Net Yield Index” v1.0.0. Data from Taza city aggregates from Dubai Land Department open data. https://doi.org/10.5281/zenodo.25676962
 - [Full study](https://github.com/taza-ae/dubai-net-yield-index)
 - [Method](https://github.com/taza-ae/dubai-net-yield-index/blob/main/METHOD.md)
 - [Article and data rights](https://github.com/taza-ae/dubai-net-yield-index/blob/main/NOTICE.md)

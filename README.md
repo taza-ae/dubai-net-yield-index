@@ -2,7 +2,7 @@
 
 # Taza Net Yield Index
 
-**Dec 2024 – Nov 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676962.svg)](https://doi.org/10.5281/zenodo.25676962) &nbsp; **Dec 2024 – Nov 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Taza Research](https://taza.ae/open-data/)
 
 **[Open the calculator](https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-net-yield-index) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
@@ -169,7 +169,7 @@ Run `python3 refresh.py` in a **separate working copy** for a source check and l
 <iframe title="Taza Net Yield Index" src="https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
 ```
 
-> Taza (https://taza.ae/), “Taza Net Yield Index” v1.0.0. Data from Taza city aggregates from Dubai Land Department open data. https://github.com/taza-ae/dubai-net-yield-index/releases/tag/v1.0.0
+> Taza (https://taza.ae/), “Taza Net Yield Index” v1.0.0. Data from Taza city aggregates from Dubai Land Department open data. https://doi.org/10.5281/zenodo.25676962
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
