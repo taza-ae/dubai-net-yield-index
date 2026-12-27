@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-yield-index&utm_content=cover"><img src="cover.jpg" alt="The Taza Net Yield Index stood at 88.42 in Nov 2026 (Dec 2025–Feb 2026 = 100 at a 6.49% after-charge yield). The model puts Dubai apartment yields at 6.95% gross and 5.74% after the service charge alone." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-net-yield-index/?utm_source=github&utm_medium=referral&utm_campaign=dubai-net-yield-index&utm_content=cover"><img src="cover.jpg" alt="The Taza Net Yield Index stood at 88.42 in Nov 2026 (Dec 2025–Feb 2026 = 100 at a 6.49% after-charge yield). The model puts Dubai apartment yields at 6.95% gross and 5.74% after the service charge alone." width="100%"></a></p>
 
 # Taza Net Yield Index
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676962.svg)](https://doi.org/10.5281/zenodo.25676962) &nbsp; **Dec 2024 – Nov 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676962.svg)](https://doi.org/10.5281/zenodo.25676962) &nbsp; **Dec 2024 – Nov 2026** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Read the study on Taza](https://taza.ae/research/studies/dubai-net-yield-index/) · [Research library](https://taza.ae/research/studies/)
 
 **[Open the calculator](https://taza-ae-dubai-indices.static.hf.space/dubai-net-yield-index/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-net-yield-index) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
